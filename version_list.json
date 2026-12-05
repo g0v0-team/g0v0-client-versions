@@ -162,6 +162,17 @@
         "name": "g0v0!",
         "versions": [
             {
+                "version": "2026.1205.0-g0v0",
+                "release_date": "2026-12-05T16:31:13Z",
+                "hashes": {
+                    "408abdb01bea16603a0441a6912a2adf": "Windows",
+                    "e2c9dc75cc875c8fa185953faa6c8bbd": "macOS",
+                    "4518e07f2bba9f5774a617b6bb1128c1": "Linux",
+                    "d5beed167c1956a1dfa841e853d3ebbd": "Android",
+                    "7e62127416f1e4b5ad1c6cb74425942c": "iOS"
+                }
+            },
+            {
                 "version": "2026.1111.1-g0v0",
                 "release_date": "2026-11-11T16:38:05Z",
                 "hashes": {
@@ -214,17 +225,6 @@
                     "0dd5b77897571a7a2f39405594756091": "Linux",
                     "54cff012e0546d38d5ae9fffebc6da7a": "Android",
                     "dab0c74fd895faeb61eb50310667e9d9": "iOS"
-                }
-            },
-            {
-                "version": "2026.923.0-g0v0",
-                "release_date": "2026-09-23T14:39:38Z",
-                "hashes": {
-                    "266dd6eabfd0d5385e7ddcb57f6a9212": "Windows",
-                    "d78f93f10c0a6caac3cc50c6881d3f58": "macOS",
-                    "22643d4061f2096cbc8c125d6c1c430d": "Linux",
-                    "27dd27bd4df3e2e79a1462f53dfea266": "Android",
-                    "42add9f101fea60ccd6836097a3abdbf": "iOS"
                 }
             }
         ]
