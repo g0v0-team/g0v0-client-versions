@@ -173,6 +173,17 @@
         "name": "g0v0!",
         "versions": [
             {
+                "version": "2026.1213.0-robin",
+                "release_date": "2026-12-13T13:47:11Z",
+                "hashes": {
+                    "14d4501d9d6848b55b08d6c462fc2656": "Windows",
+                    "6a1d8f5920592a064ba691b33e96d27d": "macOS",
+                    "45286e39efa165171790390461c398a0": "Linux",
+                    "e2046a3366147357669adffa8fb89bce": "Android",
+                    "2f378a8e86f47f18cecd57cbcf5140e0": "iOS"
+                }
+            },
+            {
                 "version": "2026.1205.0-g0v0",
                 "release_date": "2026-12-05T16:31:13Z",
                 "hashes": {
