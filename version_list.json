@@ -3,6 +3,28 @@
         "name": "osu!",
         "versions": [
             {
+                "version": "2026.1215.1-tachyon",
+                "release_date": "2026-12-15T16:31:23Z",
+                "hashes": {
+                    "4613130851dfdbaa5ba9a03bf1c5acf8": "macOS",
+                    "33a8ae02f73c094a34bf222784a01e62": "Windows",
+                    "6f3a8fe68f5ca4826e21650f9cc1d3e8": "Linux",
+                    "b49bbd3a0d4061624c922251dc16c467": "Android",
+                    "8330e9dffb05ce9fe3147fe9fd5a2ed7": "iOS"
+                }
+            },
+            {
+                "version": "2026.1215.0-lazer",
+                "release_date": "2026-12-15T16:30:11Z",
+                "hashes": {
+                    "70ba37a83f7ecb3925ac14c9bb5fd399": "macOS",
+                    "af8478ef2d912da372a063be7e10f1e5": "Windows",
+                    "8f421103495fe5307cf39269f9ae8f29": "Linux",
+                    "33983201c1222e4cab9c98ecae11ea40": "Android",
+                    "f4779956037ac108cc5800f3690b8cdb": "iOS"
+                }
+            },
+            {
                 "version": "2026.1211.1-tachyon",
                 "release_date": "2026-12-12T13:04:18Z",
                 "hashes": {
@@ -154,17 +176,6 @@
                     "133ebceecc1bb64e60b886812f69ad4c": "Linux",
                     "07b9a009056ede0eb3ca7ec413b00d66": "Android",
                     "255abec932d21cb133e06ef2fe94d41a": "iOS"
-                }
-            },
-            {
-                "version": "2026.920.0-lazer",
-                "release_date": "2026-09-20T07:25:36Z",
-                "hashes": {
-                    "71d704483b3cbdb3af826a98317d1510": "macOS",
-                    "b554b4849449c689dd9ba61bb1d0b830": "Windows",
-                    "0dae8583cfa804b0b6166c19a67d3e45": "Linux",
-                    "1f83e686f429d81bd2e33f344e8401e8": "Android",
-                    "607e49c5584570a222176a39987fc2a4": "iOS"
                 }
             }
         ]
