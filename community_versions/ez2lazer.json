@@ -3,6 +3,15 @@
         "name": "Ez2Lazer",
         "versions": [
             {
+                "version": "2026.1218.0-ez2lazer",
+                "release_date": "2026-12-18T09:02:58Z",
+                "hashes": {
+                    "e1beec112a3a53a29bf612da850d77db": "Windows ARM64",
+                    "f0c9c0b512297f5571f089d3c5de8a05": "macOS",
+                    "97d5587d08bb2a083eceda285518be2d": "Linux"
+                }
+            },
+            {
                 "version": "2026.1216.0-ez2lazer",
                 "release_date": "2026-12-15T17:09:43Z",
                 "hashes": {
@@ -37,16 +46,6 @@
                     "8d5e985612acdba3edc8bb708fb23b8f": "Windows ARM64",
                     "900be20f91bd017df7b15ddf0728a9cd": "macOS",
                     "725494af3c15080bd56c53177e56ce44": "Linux"
-                }
-            },
-            {
-                "version": "2026.1115.0-ez2lazer",
-                "release_date": "2026-11-15T15:57:23Z",
-                "hashes": {
-                    "7e45e8d8afe3d4b8a749bdf402ed71d8": "Windows x64",
-                    "18252bd363799b5eb7a978252f7462db": "Windows ARM64",
-                    "0bd3e07c7284f76bc245a7c5e136fa81": "macOS",
-                    "257e682747ddb9b053679bc5aa139f18": "Linux"
                 }
             }
         ]
