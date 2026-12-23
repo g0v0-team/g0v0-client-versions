@@ -3,6 +3,17 @@
         "name": "osu!",
         "versions": [
             {
+                "version": "2026.1223.0-tachyon",
+                "release_date": "2026-12-23T04:15:17Z",
+                "hashes": {
+                    "79073f7ca7aeaeffd6336cf16bab08dd": "macOS",
+                    "c978e8de8037b2c0f42058ecfc43b839": "Windows",
+                    "43d2671551a175cdd5faf5114d957822": "Linux",
+                    "d0ad5bfcf307107ed15cae4ba81a8b13": "Android",
+                    "bd6ae7bc4a1b57d4c414ce5a8667d4a1": "iOS"
+                }
+            },
+            {
                 "version": "2026.1222.0-tachyon",
                 "release_date": "2026-12-21T17:34:22Z",
                 "hashes": {
