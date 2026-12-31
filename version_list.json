@@ -140,6 +140,27 @@
         "name": "g0v0!",
         "versions": [
             {
+                "version": "2026.1231.1-g0v0",
+                "release_date": "2026-12-31T16:48:57Z",
+                "hashes": {
+                    "6fdb7593995d56ccf57f104da021e916": "Windows",
+                    "103aba25b6512a6fefdb3cbf06bd8d27": "macOS",
+                    "5b5c634830abfc59a7b5629193adf504": "Linux",
+                    "156bfe6767c054580a275100ad8e19b7": "Android",
+                    "2f420a5e9eba9d0784b081e0d4ed7429": "iOS"
+                }
+            },
+            {
+                "version": "2026.1231.0-g0v0",
+                "release_date": "2026-12-31T15:37:12Z",
+                "hashes": {
+                    "5c054b994c79a880b0d39755dd3bb3af": "Windows",
+                    "e61869cdcef47c6954694233998828f7": "Linux",
+                    "b10e45c629357ff2340cde52e92ccaa3": "Android",
+                    "258bf35ff73471d47180b4fd4ba3eed6": "iOS"
+                }
+            },
+            {
                 "version": "2026.1224.1-g0v0",
                 "release_date": "2026-12-24T16:44:15Z",
                 "hashes": {
@@ -181,28 +202,6 @@
                     "e29c6f4c71bae15d0f946c95bc1089eb": "Linux",
                     "16ca4fb6c40d9ed6fa9f649ab6b00fc3": "Android",
                     "8bcec36790c8a041c4e6694196437696": "iOS"
-                }
-            },
-            {
-                "version": "2026.1101.0-g0v0",
-                "release_date": "2026-10-31T17:47:07Z",
-                "hashes": {
-                    "cd725d5eb9e61bd7f1cfe898460c3a4d": "Windows",
-                    "8440b6ed1832d2d7ee4d8c0e15518377": "macOS",
-                    "244fefa3f5ed18d2a3bd10c503ed1796": "Linux",
-                    "785872449f504a9d84b567c63b9bfd34": "Android",
-                    "f61d34fe1405a238f3cbca8f64bbe869": "iOS"
-                }
-            },
-            {
-                "version": "2026.1022.1-g0v0",
-                "release_date": "2026-10-21T17:28:42Z",
-                "hashes": {
-                    "c6cd857bf09abdd763ddac347a1bce4a": "Windows",
-                    "32ef4bea982f65f6079bdf8ad51738b2": "macOS",
-                    "23bf7893722b609ea175fc1024e91aa8": "Linux",
-                    "6d72bfe217d0ed2113669248059d59f7": "Android",
-                    "39d95b36d21cf6a980232e0604f974b2": "iOS"
                 }
             }
         ]
