@@ -140,6 +140,16 @@
         "name": "g0v0!",
         "versions": [
             {
+                "version": "2027.101.0-g0v0",
+                "release_date": "2027-01-01T13:14:07Z",
+                "hashes": {
+                    "ef28bd0f33406d5252ec19cd74d7432d": "Windows",
+                    "c37bb48e81ce5d7743601b46283f2d4e": "Linux",
+                    "9be77accc0e0c0c9209be953b5a63678": "Android",
+                    "375cb4f76e5c4e170b86111b31b6725e": "iOS"
+                }
+            },
+            {
                 "version": "2026.1231.1-g0v0",
                 "release_date": "2026-12-31T16:48:57Z",
                 "hashes": {
@@ -191,17 +201,6 @@
                     "4518e07f2bba9f5774a617b6bb1128c1": "Linux",
                     "d5beed167c1956a1dfa841e853d3ebbd": "Android",
                     "7e62127416f1e4b5ad1c6cb74425942c": "iOS"
-                }
-            },
-            {
-                "version": "2026.1111.1-g0v0",
-                "release_date": "2026-11-11T16:38:05Z",
-                "hashes": {
-                    "2a4b16484bd9c026844ca4070e766335": "Windows",
-                    "c37af4c63f1f2efbe4d40c04f0a84005": "macOS",
-                    "e29c6f4c71bae15d0f946c95bc1089eb": "Linux",
-                    "16ca4fb6c40d9ed6fa9f649ab6b00fc3": "Android",
-                    "8bcec36790c8a041c4e6694196437696": "iOS"
                 }
             }
         ]
